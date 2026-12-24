@@ -1,7 +1,20 @@
-# ECO346 Assignment 3: Solar power across the world
+# ECO346 Lab, change W1: Solar power across the world in 2018
 
 **Soban Farooq · FA24-BED-067 · Section A**
 ECO346 Data Visualization Techniques for Economists, Fall 2026 (Dr. Rafi Amir-ud-Din)
+
+## What changed (W1)
+
+N = 67 is odd, so my change is W1: Question 1 now maps **2018** instead of 2023. The change is in `code/q1_join_map.py`. Questions 2, 3 and the bonus are the same as in Assignment 3.
+
+| Item | 2023 (Assignment 3) | 2018 (lab) |
+|---|---|---|
+| Countries with a solar share | 210 | **212** |
+| Map units with a value (ISO_A3_EH) | 169 | **171** |
+| Map units with no value | 7 | **5** |
+| Focus country (Micronesia) | no value | **no value** |
+
+The two extra map units are Ukraine and Lesotho. Both have a 2018 value but no 2023 value.
 
 ## Focus country
 
@@ -25,25 +38,25 @@ python code/bonus_dorling.py
 
 ## Question 1: Joining data to a world map
 
-![Figure 1](figures/fig1_solar_2023_equal_earth.svg)
+![Figure 1](figures/fig1_solar_2018_equal_earth.svg)
 
 | Item | Value |
 |---|---|
-| 1.1 Countries with a 2023 solar share (aggregates removed) | **210** |
-| 1.2 Map units (of 177) with a value, joined on ISO_A3 | **167** |
-| 1.2 … on ISO_A3_EH | **169** |
-| 1.2 … on ADM0_A3 | **167** |
+| 1.1 Countries with a 2018 solar share (aggregates removed) | **212** |
+| 1.2 Map units (of 177) with a value, joined on ISO_A3 | **169** |
+| 1.2 … on ISO_A3_EH | **171** |
+| 1.2 … on ADM0_A3 | **169** |
 | 1.3 Best key | **ISO_A3_EH** |
-| 1.3 Map units with no value (excluding Antarctica) | **7**: Western Sahara, French Southern and Antarctic Lands, Lesotho, Ukraine, Northern Cyprus, Somaliland, Kosovo |
+| 1.3 Map units with no value (excluding Antarctica) | **5**: Western Sahara, French Southern and Antarctic Lands, Northern Cyprus, Somaliland, Kosovo |
 | 1.3 Data rows with no map unit | **41** |
-| 1.4 Focus country 2023 value | **no value** |
+| 1.4 Focus country 2018 value | **no value** |
 | 1.4 Focus country has a map unit | **no** |
 
-The 41 data rows with no map unit: Montserrat, Saint Helena, Saint Pierre and Miquelon, Nauru, Cook Islands, Gibraltar, British Virgin Islands, Turks and Caicos Islands, Saint Kitts and Nevis, American Samoa, Faroe Islands, Bermuda, Dominica, Cayman Islands, United States Virgin Islands, Antigua and Barbuda, Saint Vincent and the Grenadines, Tonga, Aruba, Grenada, Seychelles, Kiribati, Guam, Saint Lucia, Samoa, Sao Tome and Principe, French Polynesia, Barbados, French Guiana, Martinique, Guadeloupe, Cape Verde, Maldives, Malta, Macao, Comoros, Reunion, Mauritius, Bahrain, Singapore, Hong Kong.
+The 41 data rows with no map unit: Montserrat, Saint Helena, Saint Pierre and Miquelon, Nauru, Cook Islands, British Virgin Islands, Gibraltar, Turks and Caicos Islands, Saint Kitts and Nevis, American Samoa, Faroe Islands, Bermuda, Cayman Islands, Dominica, Antigua and Barbuda, United States Virgin Islands, Saint Vincent and the Grenadines, Tonga, Aruba, Seychelles, Grenada, Kiribati, Guam, Saint Lucia, Samoa, Sao Tome and Principe, French Polynesia, Barbados, French Guiana, Martinique, Guadeloupe, Maldives, Malta, Cape Verde, Macao, Comoros, Reunion, Mauritius, Bahrain, Singapore, Hong Kong.
 
 **1.3 Why the keys fail.** ISO_A3 misses France and Norway because Natural Earth codes both as -99 in that column. France's map unit also includes French Guiana and Norway's includes Svalbard, so neither matches its official code exactly. ISO_A3_EH fixes this. Most of the 41 data rows with no map unit are small islands and city-states, like Malta, Singapore, Bahrain and the Caribbean islands. The 1:110m map is too coarse to draw them, so they have no polygon at all.
 
-**1.4 Focus country.** Micronesia has no 2023 value in the OWID file and no map unit, because it is a group of small Pacific islands that is too small to be drawn on the 1:110m Natural Earth map.
+**1.4 Focus country.** Micronesia has no 2018 value in the OWID file and no map unit, because it is a group of small Pacific islands that is too small to be drawn on the 1:110m Natural Earth map.
 
 ## Question 2: Projections change what a map says
 
