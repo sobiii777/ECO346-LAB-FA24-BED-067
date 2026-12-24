@@ -30,7 +30,7 @@ python code/d1_fies_5_vs_4.py
 
 Both maps use Equal Earth, the same palette and the same class limits.
 
-**What happened and why:** The 2018 map is much paler. 106 map units were under 1% in 2018, against 65 in 2023, and none had reached 20%. Two more map units have a value in 2018 because Ukraine and Lesotho have no 2023 value. Micronesia stays missing in both years, since changing the year does not give it data or a polygon. The Chapter 7 idea is using **one common scale**: the class limits are the same on both maps, so a darker color really means a higher share. With separate breaks for each year, 2018 could have looked as dark as 2023.
+**Compared with my prediction:** I predicted about the same number of map units, because the map and key are the same, and no value for Micronesia. I was right: 171 map units have a 2018 value, against 169 in 2023. I missed that Ukraine and Lesotho have 2018 values but none for 2023. The Chapter 7 idea is the join: a map unit gets a color only if its key matches a data row for that year, so the count hardly changes and Micronesia stays missing. The 2018 map is still much paler, and the common color scale makes that comparison fair.
 
 ## D1: A stricter threshold
 
@@ -44,4 +44,4 @@ Both maps use Equal Earth, the same palette and the same class limits.
 
 The breaks are the upper limit of each class. Gray areas were not surveyed, and circles mark districts with fewer than 50 households. All shares are in `figures/d1_district_shares.csv`.
 
-**What happened and why:** Every break moved down, because fewer households reach 5 items than 4. Sialkot fell from 9.67% to 8.29% but stayed in class 2. The Chapter 7 idea is **classification**: Fisher–Jenks finds natural gaps in the data, so when the shares fall the breaks fall too, and a class only shows a district's place among the others. Sialkot fell by 1.4 points while the median district fell by 4.4, so it moved up from 77th to 47th highest without changing class. The same color covers different values on the two maps, so the legends must be read.
+**Compared with my prediction:** I predicted that Sialkot's share would fall and that it would stay in class 2, because the Jenks breaks would move down too. I was right: the share fell from 9.7% to 8.3%, the breaks moved down, and the class is still 2. I missed how little Sialkot fell: 1.4 points, against 4.4 for the median district. The Chapter 7 idea is classification: Fisher-Jenks breaks come from the data, so a class shows a district's place among the others, not a fixed level.
