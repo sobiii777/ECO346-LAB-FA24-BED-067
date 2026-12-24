@@ -55,7 +55,7 @@ cb.set_label("Food-insecure households (%), same scale on both maps")
 cb.outline.set_visible(False)
 axes[1].legend(handles=[Patch(facecolor=NOT_SURVEYED, edgecolor="#777777", lw=0.4, label="not surveyed")],
                loc="lower right", frameon=False, fontsize=8.5)
-fig.suptitle("Share of households food insecure (FIES 4+ of 8), province vs district, PSLM 2019-20 (PBS)",
+fig.suptitle("Share of households food insecure (FIES 5+ of 8), province vs district, PSLM 2019-20 (PBS)",
              x=0.01, ha="left", fontsize=12.5, fontweight="bold")
 fig.text(0.01, 0.015, SOURCE + "\n" + PROJ_TEXT + " Survey-weighted (hhweight). Islamabad grouped with Punjab.",
          fontsize=7.5, color="#555555")

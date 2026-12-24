@@ -1,6 +1,6 @@
 """q1_shares_join.py - Question 1: district shares and the join.
 
-1.1 survey-weighted share of food-insecure households (fies_raw >= 4) and the
+1.1 survey-weighted share of food-insecure households (fies_raw >= 5) and the
 number of households in the file, for each of the 126 PSLM districts;
 1.2 join to the district map on dist_code.
 Run from the repository root:  python code/q1_shares_join.py

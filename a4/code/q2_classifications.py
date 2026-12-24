@@ -54,7 +54,7 @@ for ax, (name, sc) in zip(axes, schemes.items()):
               + ", ".join(map(str, sc.counts)) + ")", loc="lower right", frameon=False,
               fontsize=8, title_fontsize=8.5, alignment="left")
 
-fig.suptitle("Share of households food insecure (FIES 4+ of 8), by district, PSLM 2019-20 (PBS)",
+fig.suptitle("Share of households food insecure (FIES 5+ of 8), by district, PSLM 2019-20 (PBS)",
              x=0.01, ha="left", fontsize=12.5, fontweight="bold")
 fig.text(0.01, 0.015, SOURCE + "\n" + PROJ_TEXT + "\nSurvey-weighted (hhweight); households with missing FIES left out. "
          "Not surveyed: Gilgit-Baltistan, Azad Jammu and Kashmir and five Balochistan districts.",

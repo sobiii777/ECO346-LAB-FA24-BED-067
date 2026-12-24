@@ -64,7 +64,7 @@ ax.legend(handles=handles, loc="lower right", frameon=False, fontsize=8.5)
 fig.suptitle("Food-insecure households by district, PSLM 2019-20 (PBS):\n"
              "ranked, with the uncertainty that the quantile map hides", x=0.01, y=0.995,
              ha="left", fontsize=12, fontweight="bold")
-fig.text(0.01, 0.006, SOURCE + "\nShare of households reporting 4+ of 8 FIES items, survey-weighted (hhweight). "
+fig.text(0.01, 0.006, SOURCE + "\nShare of households reporting 5+ of 8 FIES items, survey-weighted (hhweight). "
          "Interval: share ± 1.96 standard errors,\nusing the Kish effective sample size (sum of weights squared / sum of squared weights). "
          f"Sialkot (focus district) in orange.", fontsize=7, color="#555555")
 fig.subplots_adjust(left=0.24, right=0.97, top=0.94, bottom=0.03)
@@ -76,5 +76,5 @@ print(f"National weighted share (surveyed areas): {national:.1f}%")
 print(f"Interval width: median {(T['hi'] - T['lo']).median():.1f} pp, widest {(T['hi'] - T['lo']).max():.1f} pp")
 print(f"Districts whose interval is wider than 25 pp: {len(wide)}: {', '.join(wide['pslm_name'].str.title())}")
 print("Top five:", T.tail(5)[["pslm_name", "share", "n_households", "lo", "hi"]].round(1).values.tolist())
-top_q = T[T["share"] > 21.06]
-print(f"Quantile top class (21.1-58.8%): {len(top_q)} districts; range {top_q['share'].min():.1f} to {top_q['share'].max():.1f}")
+top_q = T[T["share"] > T["share"].quantile(0.8)]
+print(f"Quantile top class: {len(top_q)} districts; range {top_q['share'].min():.1f} to {top_q['share'].max():.1f}")

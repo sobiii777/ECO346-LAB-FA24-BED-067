@@ -53,8 +53,8 @@ def codes():
 def households():
     h = pd.read_csv(BASE + "pslm_hh_subset.csv",
                     usecols=["hhid", "prov_code", "dist_code", "hhweight", "fies_raw"])
-    # Food insecure = 4 or more of the 8 FIES items. Missing fies_raw stays missing.
-    h["insecure"] = np.where(h["fies_raw"].isna(), np.nan, (h["fies_raw"] >= 4).astype(float))
+    # Food insecure = 5 or more of the 8 FIES items. Missing fies_raw stays missing.
+    h["insecure"] = np.where(h["fies_raw"].isna(), np.nan, (h["fies_raw"] >= 5).astype(float))
     return h
 
 
