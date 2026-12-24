@@ -1,0 +1,8 @@
+CONTINENT,Web Mercator (EPSG:3857),Equal Earth (EPSG:8857),Mercator / Equal Earth
+Asia,14.4,23.1,0.62
+Africa,10.2,22.2,0.46
+North America,34.6,18.1,1.91
+Europe,31.1,17.1,1.82
+South America,6.4,13.2,0.48
+Oceania,3.3,6.3,0.52
+Seven seas (open ocean),0.0,0.0,

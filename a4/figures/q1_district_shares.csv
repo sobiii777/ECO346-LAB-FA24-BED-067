@@ -1,0 +1,127 @@
+dist_code,share,n_households,n_fies,pslm_name
+101,6.4,122,121,abbottabad
+102,8.6,107,107,bajur
+103,7.49,95,92,bannu
+104,17.59,72,70,batagram
+105,7.11,78,72,bunair
+106,11.04,157,152,charsada
+107,6.02,79,79,chitral
+108,8.65,145,140,d. i. khan
+109,2.24,87,85,hangu
+110,8.73,132,131,haripur
+111,8.71,100,93,karak
+112,0.66,122,122,khyber
+113,15.38,91,91,kohat
+114,16.03,147,138,kohistan
+115,3.23,65,65,kurram
+116,6.1,73,69,lakki marwat
+117,20.36,170,168,lower dir
+118,5.56,82,82,malakand
+119,2.14,144,143,mansehra
+120,10.44,176,172,mardan
+121,17.16,61,58,mohmand
+122,4.26,74,73,north waziristan
+123,8.31,143,129,nowshera
+124,1.01,52,50,orakzai
+125,6.77,308,301,peshawar
+126,1.64,58,58,shangla
+127,21.06,65,64,south waziristan
+128,3.91,158,153,swabi
+129,11.79,132,131,swat
+130,28.79,55,54,tank
+131,12.36,53,50,tor garh
+132,11.72,155,154,upper dir
+201,2.73,209,207,attock
+202,22.76,296,292,bahawalnagar
+203,13.5,390,387,bahawalpur
+204,11.6,192,186,bhakhar
+205,8.65,177,173,chakwal
+206,12.37,158,158,chiniot
+207,20.61,190,188,d. g. khan
+208,7.21,597,589,faisalabad
+209,9.72,368,351,gujranwala
+210,2.01,255,243,gujrat
+211,6.37,153,150,hafizabad
+212,6.55,165,162,islamabad
+213,10.34,158,155,jehlum
+214,21.62,261,254,jhang
+215,27.63,322,312,kasur
+216,22.21,267,263,khanewal
+217,7.89,161,156,khushab
+218,13.8,706,638,lahore
+219,41.04,80,80,layyah
+220,21.73,161,151,lodhran
+221,9.33,142,138,mandi bahauddin
+222,7.4,174,168,mianwali
+223,10.39,418,413,multan
+224,20.85,384,377,muzaffar garh
+225,14.48,141,129,nankana sahib
+226,13.66,188,186,narowal
+227,2.25,184,181,okara
+228,2.18,202,193,pakpattan
+229,14.12,299,295,rahim yar khan
+230,14.33,160,159,rajanpur
+231,8.23,530,522,rawalpindi
+232,2.94,249,239,sahiwal
+233,12.77,336,332,sargodha
+234,11.38,316,309,sheikhupura
+235,9.67,216,215,sialkot
+236,13.75,198,195,t.t. singh
+237,8.1,194,192,vehari
+301,21.39,160,152,badin
+302,25.33,104,104,dadu
+303,12.57,178,176,ghotki
+304,14.31,232,213,hyderabad
+305,9.3,122,112,jacobabad
+306,28.05,85,82,jamshoro
+307,9.53,321,303,karachi central
+308,6.87,281,261,karachi east
+309,6.02,153,141,karachi malir
+310,5.32,211,202,karachi south
+311,8.85,261,240,karachi west
+312,31.97,91,91,kashmore
+313,29.86,232,231,khairpur
+314,5.79,164,156,korangi
+315,17.66,166,165,larkana
+316,20.36,80,75,matiari
+317,4.73,162,128,mir pur khas
+318,8.25,136,135,nowshero feroze
+319,12.3,165,159,sanghar
+320,27.59,127,123,shahdadkot
+321,16.86,165,162,shaheed banazir abad
+322,21.32,118,116,shikarpur
+323,16.01,94,94,sujawal
+324,14.8,134,132,sukkur
+325,18.88,88,86,tando allah yar
+326,18.05,103,101,tando muhammad khan
+327,11.28,131,122,tharparkar
+328,18.39,120,107,thatta
+329,15.9,94,86,umer kot
+401,58.78,46,45,awaran
+402,49.86,64,64,barkhan
+404,31.86,69,69,dera bugti
+405,18.95,37,37,duki
+406,2.15,49,47,gwadar
+407,10.03,55,53,harnai
+408,41.1,79,79,jaffarabad
+410,23.87,64,64,kachhi/ bolan
+411,23.03,80,78,kalat
+412,10.87,89,87,kech/turbat
+413,15.33,71,61,kharan
+414,27.09,96,95,khuzdar
+415,2.34,44,41,kohlu
+416,5.47,43,43,lasbela
+417,20.99,67,66,loralai
+418,18.95,62,62,mastung
+420,37.66,79,73,nasirabad/ tamboo
+421,17.08,52,51,nushki
+423,20.97,130,128,pishin
+424,26.73,71,69,qilla abdullah
+425,3.17,62,62,qilla saifullah
+426,21.27,189,183,quetta
+427,13.49,37,37,shaheed sikandar abad
+428,1.87,26,26,sherani
+429,16.42,76,76,sibbi
+430,26.82,50,50,sohbatpur
+431,13.17,67,66,washuk
+433,8.65,69,67,ziarat
